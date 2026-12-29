@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | ShopZone</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/cart.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="top-strip">Big savings, great finds — welcome to ShopZone</div>
+  <header class="site-header"><a class="brand" href="index.html">Shop<span>Zone</span><small>.</small></a><div class="header-spacer"></div><nav class="header-actions"><a href="pages/products.html">Products</a><a href="cart.html" class="cart-link active">🛒 Cart <b class="cart-count">0</b></a></nav></header>
+  <nav class="category-nav"><a href="index.html">Home</a><a href="pages/products.html">Continue shopping</a></nav>
+  <main class="wrap cart-page">
+    <div class="page-heading"><span class="eyebrow">YOUR SHOPPING BAG</span><h1>Shopping <em>cart.</em></h1><p>Review your picks and get ready for checkout.</p></div>
+    <section id="emptyCart" class="empty-cart" hidden><div class="empty-bag">🛍</div><h2>Your cart is waiting for something good.</h2><p>You haven't added any products yet.</p><a class="btn btn-primary" href="pages/products.html">Explore products →</a></section>
+    <div id="cartContent" class="cart-layout">
+      <section class="cart-items-panel"><div class="cart-panel-heading"><h2>Your items</h2><span id="cartItemCount">0 items</span></div><div id="cartItems"></div><a class="continue-link" href="pages/products.html">← Continue shopping</a></section>
+      <aside class="order-summary"><span class="eyebrow">THE TOTALS</span><h2>Order summary</h2>
+        <div class="summary-row"><span>Subtotal</span><strong id="subtotal">₹0.00</strong></div>
+        <div class="summary-row"><span>Delivery</span><strong id="delivery">₹0.00</strong></div>
+        <div class="summary-row saving"><span>Discount</span><strong id="discount">− ₹0.00</strong></div>
+        <div class="summary-line"></div><div class="summary-row total-row"><span>Total</span><strong id="finalTotal">₹0.00</strong></div>
+        <p class="shipping-hint">Free delivery on orders of ₹499 or more. Get 5% off orders of ₹1,000 or more.</p>
+        <button class="checkout-btn" id="checkoutBtn" type="button">Proceed to checkout <span>→</span></button>
+        <small class="checkout-note">🔒 Demo checkout — no payment will be collected.</small>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-footer" href="index.html">Shop<span>Zone</span><small>.</small></a><p>Good finds for everyday living.</p><span>© 2026 ShopZone. Demo shopping website.</span></div></footer>
+  <script src="js/products.js"></script><script src="js/cart.js"></script>
+</body>
+</html>

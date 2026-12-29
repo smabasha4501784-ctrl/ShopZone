@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products | ShopZone</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/catalogue.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="top-strip">Big savings, great finds — welcome to ShopZone</div>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Shop<span>Zone</span><small>.</small></a>
+    <form class="header-search" id="headerSearch"><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+    <nav class="header-actions"><a href="../index.html">Home</a><a href="../cart.html" class="cart-link">🛒 Cart <b class="cart-count">0</b></a></nav>
+  </header>
+  <nav class="category-nav">
+    <a href="products.html">All products</a><a href="products.html?category=Electronics">Electronics</a><a href="products.html?category=Fashion">Fashion</a><a href="products.html?category=Home">Home & Living</a><a href="products.html?category=Accessories">Accessories</a>
+  </nav>
+  <main class="wrap catalogue-page">
+    <div class="catalogue-intro"><div><span class="eyebrow">THE SHOPZONE COLLECTION</span><h1>Find something <em>you'll love.</em></h1><p>Explore our collection of everyday favourites.</p></div><div class="catalogue-count"><strong id="resultCount">30</strong><span>products to explore</span></div></div>
+    <div class="catalogue-layout">
+      <aside class="filter-panel">
+        <div class="filter-title"><h2>Filters</h2><button id="resetFilters" class="clear-btn" type="button">Clear all</button></div>
+        <div class="filter-group"><h3>Category</h3>
+          <label><input type="radio" name="category" value="All" checked> All products</label>
+          <label><input type="radio" name="category" value="Electronics"> Electronics</label>
+          <label><input type="radio" name="category" value="Fashion"> Fashion</label>
+          <label><input type="radio" name="category" value="Home"> Home & Living</label>
+          <label><input type="radio" name="category" value="Accessories"> Accessories</label>
+        </div>
+        <div class="filter-group"><h3>Price range (₹)</h3><div class="price-inputs"><input type="number" id="minPrice" min="0" placeholder="Min"><span>—</span><input type="number" id="maxPrice" min="0" placeholder="Max"></div><button id="applyPrice" class="filter-apply" type="button">Apply price</button></div>
+        <div class="filter-group"><h3>Customer rating</h3>
+          <label><input type="radio" name="rating" value="0" checked> Any rating</label>
+          <label><input type="radio" name="rating" value="3"> 3★ & above</label>
+          <label><input type="radio" name="rating" value="4"> 4★ & above</label>
+          <label><input type="radio" name="rating" value="4.5"> 4.5★ & above</label>
+        </div>
+      </aside>
+      <section class="catalogue-results">
+        <div class="catalogue-toolbar"><span id="resultLabel">Showing all products</span><label>Sort by <select id="sortProducts"><option value="featured">Featured</option><option value="low-high">Price: low to high</option><option value="high-low">Price: high to low</option><option value="rating">Top rated</option><option value="name">Name: A to Z</option></select></label></div>
+        <div id="catalogueContainer" class="product-grid"></div>
+        <div id="noProducts" class="no-products" hidden><div>⌕</div><h2>No products found</h2><p>Try changing your search or filters.</p><button class="btn btn-primary" id="emptyReset" type="button">Clear filters</button></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand brand-footer" href="../index.html">Shop<span>Zone</span><small>.</small></a><p>Good finds for everyday living.</p><span>© 2026 ShopZone. Demo shopping website.</span></div></footer>
+  <script src="../js/products.js"></script><script src="../js/cart.js"></script><script src="../js/catalogue.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+ .catalogue-page{padding-top:54px;padding-bottom:75px}
+.catalogue-intro{display:flex;justify-content:space-between;align-items:end;padding-bottom:35px;border-bottom:1px solid var(--line)}
+.catalogue-intro h1{font-size:46px}.catalogue-intro p{color:var(--muted);font-size:13px;margin-top:12px}
+.catalogue-count{text-align:right;color:var(--muted);font-size:11px}.catalogue-count strong{display:block;color:var(--green);font-family:'Playfair Display',serif;font-size:35px;line-height:1.1}
+.catalogue-layout{display:grid;grid-template-columns:220px 1fr;gap:32px;padding-top:30px}
+.filter-panel{border:1px solid var(--line);padding:20px;height:max-content;position:sticky;top:15px}
+.filter-title{display:flex;justify-content:space-between;align-items:center;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.filter-title h2{font-size:16px}.clear-btn{border:0;background:none;color:var(--green);font-size:10px;font-weight:700}
+.filter-group{padding:18px 0;border-bottom:1px solid var(--line)}.filter-group:last-child{border:0}.filter-group h3{font-size:12px;margin-bottom:13px}
+.filter-group label{display:flex;align-items:center;gap:8px;font-size:11px;color:#626d65;margin:10px 0;cursor:pointer}.filter-group input[type=radio]{accent-color:var(--green)}
+.price-inputs{display:flex;align-items:center;gap:6px}.price-inputs input{width:calc(50% - 10px);min-width:0;border:1px solid var(--line);padding:8px 5px;font-size:11px;border-radius:3px}.price-inputs span{color:#999}
+.filter-apply{width:100%;margin-top:10px;background:var(--green);color:white;border:0;padding:8px;font-size:11px}
+.catalogue-toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;color:var(--muted);font-size:11px}.catalogue-toolbar label{display:flex;align-items:center;gap:8px}
+.catalogue-toolbar select{border:1px solid var(--line);background:#fff;padding:8px;font-size:11px;color:var(--ink)}
+.catalogue-results .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.catalogue-results .product-image{height:185px}
+.no-products{text-align:center;padding:70px 20px;background:#f8f9f5}.no-products>div{font-size:45px;color:#9aab8d}.no-products h2{font-family:'Playfair Display',serif;margin:8px}.no-products p{color:var(--muted);font-size:12px;margin-bottom:20px}
